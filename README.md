@@ -1,2 +1,2 @@
-- 🔭 I’m currently working on: eazyizzie.dev migration to [izpz.studio](tab:https//:izpz.studio) journal.
-- 🌱 I’m currently learning: Golang, Javascript, UX Research
+- 🔭 I’m currently working on: Coding school and personal projects.
+- 🌱 I’m currently learning: Golang, Javascript and Typescript, along with Rust and UX Research.
